@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Creative Technology Department</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h2>Creative Technology Department</h2>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#programs">Academic Programs</a>
+      <a href="#faculty">Faculty Members</a>
+      <a href="#admission">Admission Inquiry</a>
+    </nav>
+  </header>
+
+  <section id="home">
+    <h1>Welcome to the Creative Technology Department</h1>
+    <p>
+      The Creative Technology Department brings Art and Technology together.
+      Here, students learn how to design, code and create modern digital
+      products such as websites, games, animations and apps.
+    </p>
+    <p>
+      Our mission is to prepare creative and skilled students who can solve
+      real-world problems using technology.
+    </p>
+    <a class="button" href="#admission">Apply Now</a>
+  </section>
+
+  <section id="programs">
+    <h2>Academic Programs</h2>
+    <div class="row">
+
+      <div class="card">
+        <img src="images/DS.png" alt="Data Science">
+        <h3>BS Data Science</h3>
+        <p>BS DS (Data Science) is a four-year degree centered on analyzing large datasets using statistics, programming, and machine learning to uncover insights. Graduates commonly work as data scientists, data analysts, or business intelligence developers.</p>
+      </div>
+
+      <div class="card">
+        <img src="images/CGD.png" alt="Game Development">
+        <h3>BS Game Development</h3>
+        <p>BS CGD (Computer Games Development) is a four-year degree dedicated to programming, 3D graphics, and creative design for video games and interactive simulations. Graduates typically become gameplay programmers, game designers, or AR/VR developers.</p>
+      </div>
+
+      <div class="card">
+        <img src="images/SE.png" alt="Software Engineering">
+        <h3>BS Software Engineering</h3>
+        <p>BS SE (Software Engineering) is a four-year degree focused on designing, developing, testing, and maintaining large-scale software applications. Graduates typically work as software engineers, full-stack developers, or project managers.</p>
+      </div>
+
+      <div class="card">
+        <img src="images/AI.png" alt="Artificial Intelligence">
+        <h3>BS Artificial Intelligence</h3>
+        <p>BS AI (Artificial Intelligence) is a four-year degree focused on programming, math, and machine learning to build systems that think and learn like humans. Graduates typically work as AI engineers, machine learning specialists, or data scientists.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="faculty">
+    <h2>Faculty Members</h2>
+    <div class="row">
+
+      <div class="card">
+        <img src="images/dean.png" alt="Dean">
+        <h3>Dr Mehdi Hassan</h3>
+        <p>Dean</p>
+      </div>
+
+      <div class="card">
+        <img src="images/hod.png" alt="Head of Department">
+        <h3>Dr Imran Ihsan</h3>
+        <p>Head of Department (HoD)</p>
+      </div>
+
+      <div class="card">
+        <img src="images/SSS.png" alt="Favourite Faculty Member">
+        <h3>Sir Sharif Hussain</h3>
+        <p>Favourite Faculty Member</p>
+      </div>
+
+      <div class="card">
+        <img src="images/ADV.png" alt="Class Advisor">
+        <h3>Miss Amna Sarwar</h3>
+        <p>Class Advisor</p>
+      </div>
+
+    </div>
+  </section>
+
+
+  <section id="admission">
+    <h2>Admission Inquiry</h2>
+
+    <form id="inquiryForm">
+
+      <label for="fullName">Full Name</label>
+      <input type="text" id="fullName" placeholder="Enter your full name">
+      <p class="error" id="nameError"></p>
+
+      <label for="email">Email Address</label>
+      <input type="text" id="email" placeholder="example@gmail.com">
+      <p class="error" id="emailError"></p>
+
+      <label for="mobile">Mobile Number</label>
+      <input type="text" id="mobile" placeholder="03001234567">
+      <p class="error" id="mobileError"></p>
+
+      <label for="program">Select Academic Program</label>
+      <select id="program">
+        <option value="">-- Select Program --</option>
+        <option value="Graphic Design">BS Software Engineering</option>
+        <option value="Game Development">BS Game Development</option>
+        <option value="Multimedia and Animation">BS Data Science</option>
+        <option value="Multimedia and Animation">BS Artificial <I></I>ntelligence</option>
+      </select>
+      <p class="error" id="programError"></p>
+
+      <label for="message">Inquiry Description</label>
+      <textarea id="message" rows="4" placeholder="Write your question here"></textarea>
+      <p class="error" id="messageError"></p>
+
+      <button type="submit">Submit Inquiry</button>
+    </form>
+
+  
+    <p id="successMessage"></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Creative Technology Department | Air University, E-9 Campus, Islamabad</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
